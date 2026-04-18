@@ -1,0 +1,118 @@
+BHISHMAK VAGHELA
+
+📞 +91 9979269581 | ✉️ bhish003@gmail.com
+
+Success Oriented & Experienced professional seeking jobs in Project Management & Project Life-Cycle Management | Driving End-to-End Delivery, Quality Excellence & Process Efficiency Across Software Projects
+
+PROFILE
+
+Results-driven Project Management Professional with over 11 years of experience overseeing end-to-end software development lifecycles, testing operations, and quality assurance for web and mobile applications. Skilled in project planning, execution, and delivery within Agile and Scrum environments, ensuring alignment with business objectives, timelines, and budgets.
+
+Experienced in leading cross-functional teams, mentoring QA and development professionals, and implementing process improvement frameworks that enhance product quality and operational efficiency.
+
+Proficient in automation and manual testing using Selenium (Python), Cypress, and Playwright (Python), coupled with strong expertise in risk management, stakeholder communication, and performance tracking.
+
+Adept at coordinating multi-phase projects, driving collaboration between development, testing, and business units, and delivering scalable, reliable technology solutions.
+
+Certified in Scrum Fundamentals and Data Science, with working knowledge of AI, machine learning, and cyber law compliance.
+
+Recognized for a proven ability to bridge technical depth with managerial oversight, ensuring projects meet both quality benchmarks and strategic goals.
+
+Languages: English, Hindi, Gujarati
+
+CORE COMPETENCIES
+Project Management & Operations
+Agile & Scrum Methodologies
+QA Process Development
+Training & Onboarding of QA Teams
+Reporting & Documentation
+Stakeholder Communication
+Functional & Non-Functional Testing
+System & Regression Testing
+Test Planning & Execution
+Cross-Browser Testing
+Web & Mobile Application Testing
+Automation Tools: Selenium (Python), Cypress, Playwright (Python)
+Bug Tracking & Resolution
+SOFT SKILLS
+Analytical Mindset
+Powerful Strategist
+Visionary Leader
+Critical Thinker
+ACADEMIC CREDENTIALS
+B. Tech – Computer Science, School of Technology, Singhania University, Rajasthan | Jun 2012
+12th Science (ISC), Seventh Day Adventist Higher Secondary School, Ahmedabad | May 2008
+10th (ICSE), Seventh Day Adventist Higher Secondary School, Ahmedabad | May 2006
+PROFESSIONAL EXPERIENCE
+Design'N'Buy Web2Print Solutions – Sr. Software Test Engineer
+
+📍 Ahmedabad, India | May 2022 – Apr 2025
+
+Key Responsibilities
+
+Test Planning & Execution
+
+Review design documents to ensure all requirements are testable
+Develop test cases and execute manual & automated testing (Selenium, Cypress, Playwright)
+
+Defect Management & Reporting
+
+Document test results and report defects
+Monitor bug resolution and validate fixes
+
+Product Review & QA Input
+
+Participate in product design reviews
+Suggest improvements for usability and quality
+
+Team Leadership & Mentoring
+
+Train QA team members
+Optimize testing schedules and resource allocation
+iQlance Solutions Pvt Ltd – QA Team Lead
+
+📍 Ahmedabad, India | Mar 2021 – May 2022
+
+Key Responsibilities
+
+Team Leadership & Management
+
+Manage QA team, assign tasks, monitor progress
+Generate status reports for senior management
+
+Quality Assurance & Testing
+
+Perform regression testing
+Develop QA processes for consistent product performance
+
+Collaboration & Agile Delivery
+
+Work with Agile/Scrum teams
+Provide QA inputs during sprint cycles
+PREVIOUS EXPERIENCE
+Spearline Pvt Ltd – Software QA Engineer
+
+📍 Ahmedabad (Remote) | Jun 2020 – Oct 2020
+
+Maintained test cases and documentation
+Conducted unit, regression, and functional tests
+Built automated scripts and did peer reviews
+Primea Systems Pvt Ltd – Senior System Engineer (QA, Support & Networking)
+
+📍 Ahmedabad, India | Oct 2014 – Feb 2020
+
+Conducted functional, regression, integration, and UAT testing
+Installed hardware/software and trained users
+Managed bug tracking and troubleshooting
+Handled Active Directory user management and security
+CERTIFICATIONS
+Certified Project Management Professional – PMI
+Scrum Fundamentals Certified – ScrumStudy
+TECHNICAL SKILLS
+Test Management: Zoho Project, Jira + Zephyr
+Automation Tools: Selenium (Python), Cypress, Playwright (Python)
+Performance Testing: Apache JMeter
+Methodologies: Agile (Scrum), Waterfall, UAT Coordination
+Collaboration Tools: Confluence, Slack, Microsoft Teams
+PERSONAL DOSSIER
+Languages Known: English | Hindi | Gujarati

@@ -1,0 +1,135 @@
+## **RAHUL SHARMA**
+
+📞 +91 98XXXXXXX | ✉️ [rahul.sharma@email.com](mailto:rahul.sharma@email.com) | 🔗 LinkedIn: linkedin.com/in/rahulsharma
+
+---
+
+## **PROFILE**
+
+Results-driven IT Project Manager with 7 years of experience leading end-to-end delivery of scalable software solutions, specializing in Python-based systems, AWS cloud infrastructure, and Large Language Model (LLM) applications. Proven expertise in managing cross-functional teams, delivering AI-powered products, and aligning technology solutions with business goals.
+
+Strong background in Agile and Scrum methodologies, cloud-native architecture, and AI/ML integration. Adept at stakeholder communication, risk management, and optimizing development workflows to ensure timely and high-quality delivery.
+
+---
+
+## **CORE COMPETENCIES**
+
+* Project Management & Delivery
+* Agile / Scrum Methodologies
+* AI/ML Project Execution (LLMs, NLP)
+* AWS Cloud Architecture & Deployment
+* Python Backend Development
+* Stakeholder Communication & Reporting
+* Risk & Resource Management
+* CI/CD & DevOps Coordination
+* Product Lifecycle Management
+
+---
+
+## **TECHNICAL SKILLS**
+
+* **Languages:** Python, SQL
+* **Cloud:** AWS (EC2, S3, Lambda, RDS, SageMaker, API Gateway)
+* **AI/ML:** LLM Integration (OpenAI, HuggingFace), NLP Pipelines, RAG
+* **Frameworks:** FastAPI, Flask
+* **Databases:** MySQL, PostgreSQL, MongoDB
+* **Tools:** Jira, Confluence, Git, Docker
+* **CI/CD:** GitHub Actions, AWS CodePipeline
+
+---
+
+## **PROFESSIONAL EXPERIENCE**
+
+### **Senior IT Project Manager**
+
+**ABC Tech Solutions Pvt Ltd | Bangalore, India**
+📅 Jun 2022 – Present
+
+**Key Responsibilities**
+
+* Led development of AI-powered applications using LLMs for automation and decision-making systems
+* Managed cloud infrastructure on AWS, optimizing cost and performance
+* Coordinated cross-functional teams (developers, data scientists, QA) across multiple projects
+* Implemented Agile methodologies, improving sprint efficiency by 30%
+* Designed scalable backend systems using Python (FastAPI)
+
+**Key Achievements**
+
+* Delivered LLM-based chatbot platform reducing customer support costs by 40%
+* Migrated legacy systems to AWS, reducing infrastructure costs by 25%
+
+---
+
+### **IT Project Manager**
+
+**XYZ Innovations Pvt Ltd | Ahmedabad, India**
+📅 Jan 2020 – May 2022
+
+**Key Responsibilities**
+
+* Managed multiple web and cloud-based projects using Agile frameworks
+* Designed and deployed REST APIs using Python
+* Oversaw AWS deployments including EC2, Lambda, and RDS
+* Ensured project delivery within timelines and budgets
+
+**Key Achievements**
+
+* Successfully deployed a recommendation engine using NLP models
+* Reduced system downtime by implementing monitoring and alerting systems
+
+---
+
+### **Software Engineer → Associate Project Manager**
+
+**TechNova Systems | Pune, India**
+📅 Jul 2017 – Dec 2019
+
+**Key Responsibilities**
+
+* Developed backend services using Python and Flask
+* Assisted in project planning, sprint management, and stakeholder communication
+* Collaborated with DevOps teams for CI/CD implementation
+
+---
+
+## **PROJECT HIGHLIGHTS**
+
+* **LLM-based Resume Screening System**
+  Built a RAG-based system to match resumes with job descriptions using embeddings and vector search
+
+* **AI Customer Support Bot**
+  Designed chatbot using LLM APIs integrated with company knowledge base
+
+* **Cloud Migration Project**
+  Migrated on-prem systems to AWS with zero downtime
+
+---
+
+## **EDUCATION**
+
+* **B.Tech – Computer Science**
+  NIT Surat | 2017
+
+---
+
+## **CERTIFICATIONS**
+
+* AWS Certified Solutions Architect – Associate
+* Certified Scrum Master (CSM)
+* Machine Learning Specialization – Coursera
+
+---
+
+## **SOFT SKILLS**
+
+* Leadership & Team Management
+* Strategic Thinking
+* Problem Solving
+* Effective Communication
+
+---
+
+## **PERSONAL DETAILS**
+
+* Languages: English, Hindi, Gujarati
+* Location: Ahmedabad, India

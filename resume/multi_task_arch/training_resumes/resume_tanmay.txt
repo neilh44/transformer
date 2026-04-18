@@ -1,0 +1,94 @@
+
+---
+
+**TANMAY GOEL**
+Software Engineer Intern
++91 912345678 | [tgoelXX@gmail.com](mailto:tgoelXX@gmail.com) | LinkedIn | GitHub | Bengaluru
+
+---
+
+### **PROFESSIONAL SUMMARY**
+
+Software engineer with 1+ year of experience in full-stack web development and applied machine learning. B.Tech graduate (GPA: 9.06) with strong expertise in Python, Django, React, SQL, MongoDB, and ML libraries including Pandas, NumPy, and Scikit-Learn. Proven ability to build CI/CD pipelines, optimize backend systems, and deliver high-accuracy models.
+
+---
+
+### **TECHNICAL SKILLS**
+
+**Programming Languages:** Python, C, C++
+**Frontend & Frameworks:** ReactJS, Django
+**Databases & Platforms:** MongoDB, SQL, PyCharm, Jupyter Notebook, Visual Studio Code, IntelliJ IDE
+**Platforms & Library:** Pandas, NumPy, Scikit-Learn, Matplotlib
+**Others:** Rapport building, strong stakeholder management, people management, excellent communication
+
+---
+
+### **PROFESSIONAL EXPERIENCE (1+ YEARS)**
+
+**Software Engineer Intern**
+National Instruments — *Jul 2021 - Jun 2022*
+Bengaluru
+
+* Built and maintained web server components and APIs, enabling reliable feature delivery.
+* Designed and managed CI/CD pipelines to handle releases, reducing manual effort by 20 hours/week and improving deployment consistency.
+* Fixed 15 major bugs over 8 months, strengthening quality and lowering defects.
+* Delivered features with 0 post-release bugs, increasing usage by over 23%.
+* Optimized API endpoints by refactoring caching and parallelism, cutting average latency from 350ms to 120ms, delivering a 66% faster response and smoother UX.
+* Built horizontal scaling to support 4x peak concurrency, achieving 99.97% uptime and enabling 2x faster recovery after failures within minutes during peak loads.
+
+**Technologies Used:** Python, Django, SQL, MongoDB, CI/CD
+
+---
+
+**Research Intern**
+IIT Guwahati — *Mar 2021 - Jun 2021*
+Bengaluru
+
+* Applied networking expertise to mitigate security threats, eliminating 75% of identified risks.
+* Researched Network-on-Chip (NoC) architectures and presented a report on vulnerabilities and remediation strategies.
+* Built and hosted a traffic-capture application; generated insights to improve usage areas and guide optimization initiatives.
+* Engineered API optimizations to cut response time by 40% faster delivering efficiency gains for internal tools and workflows globally across teams.
+* Developed a minimal viable feature for report sharing that boosted collaboration and added 50 new users within two weeks across the team sprint.
+* Implemented lightweight microservice packaging to handle peak loads achieving 99.9% uptime and smoother user experiences during stress tests across the internal dev infrastructure.
+
+**Technologies Used:** Python, Pandas, SQL
+
+---
+
+### **PROJECTS**
+
+**Paper2Code Prediction** — *Dec 2023 - Feb 2024*
+
+* Developed and deployed an ML model to forecast student academic performance on preprocessed datasets.
+* Delivered 96% accuracy by evaluating classification vs regression approaches; enhanced data quality by 33% through robust cleaning and encoding.
+* Identified key drivers via feature analysis, enabling targeted interventions and improving outcomes by 73%.
+
+**Credit Card Fraud Detection** — *Sep 2023 - Oct 2023*
+
+* Built a logistic regression model with feature engineering; used under-sampling and ensembles to address class imbalance. Achieved 87% model precision and minimized false positives by 16% through rigorous feature engineering and hyperparameter tuning.
+* Implemented under-sampling and ensemble techniques, improving performance by 15%, optimizing efficiency by 23%, and raising precision by 6%.
+
+**Heart Disease Prediction** — *July 2023 - Aug 2023*
+
+* Developed a logistic model to predict heart disease; implemented HIPAA-compliant encryption across healthcare solutions.
+* Built a logistic model achieving 97% precision and enhanced healthcare outcomes by 26% through precise predictions.
+* Implemented HIPAA-compliant data encryption, decreasing data breach incidents by 40% and ensuring patient privacy.
+
+---
+
+### **EDUCATION**
+
+Bachelor of Technology | Jun 2022
+GL Bajaj Institute of Technology and Management
+
+---
+
+### **CERTIFICATIONS**
+
+Programming in Python (Meta) | Introduction to Data Analyst (IBM) | Foundations: Data, Data, Everywhere (Google)
+
+---
+
+
+
+

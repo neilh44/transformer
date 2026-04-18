@@ -1,0 +1,242 @@
+[
+    {
+        "text": "Rahul Sharma is a seasoned software engineer based in Bengaluru with a strong focus on data-driven solutions. In his six years of experience, he has led multiple projects at armakuni, where he architected scalable data pipelines using Python and SQL, and deployed them on AWS. Rahul holds a Bachelor's degree from the Indian Institute of Technology Bombay and is passionate about leveraging cloud technologies to solve complex business problems.",
+        "location": "bengaluru",
+        "skills": "Python, SQL, AWS",
+        "education": "Indian Institute of Technology Bombay",
+        "experience": "Senior Software Engineer with 6 years of experience",
+        "companies": "armakuni"
+    },
+    {
+        "text": "Priya Patel is an enthusiastic Java developer currently interning at techsolve solutions in Ahmedabad. During her internship, she contributed to building microservices with Spring Boot and containerized them using Docker. Priya earned her Bachelor of Technology from the University of Delhi, where she developed a deep understanding of backend development and cloud deployment practices.",
+        "location": "ahmedabad",
+        "skills": "Java, Spring Boot, Docker",
+        "education": "University of Delhi",
+        "experience": "Intern",
+        "companies": "techsolve solutions"
+    },
+    {
+        "text": "Arjun Mehta is a senior AI researcher based in Mumbai, India, with expertise in C++ and machine learning frameworks such as TensorFlow. Over his decade-long career at national instruments, Arjun has designed and optimized predictive models for real-time signal processing. He holds a Master’s degree from the Indian Institute of Science and is dedicated to pushing the boundaries of intelligent systems.",
+        "location": "mumbai",
+        "skills": "C++, TensorFlow, Machine Learning",
+        "education": "Indian Institute of Science",
+        "experience": "Senior Software Engineer with 10 years of experience",
+        "companies": "national instruments"
+    },
+    {
+        "text": "Sneha Rao is a full-stack web developer with five years of experience, currently working at Infosys in Bengaluru. She builds responsive user interfaces with React and develops robust back-end services using Node.js. Sneha earned her Bachelor of Engineering from Birla Institute of Technology and Science and is proficient in modern web technologies and agile development practices.",
+        "location": "bengaluru",
+        "skills": "JavaScript, React, Node.js",
+        "education": "Birla Institute of Technology and Science",
+        "experience": "5 years of experience",
+        "companies": "Infosys"
+    },
+    {
+        "text": "Vikram Singh is a senior data analyst based in Ahmedabad, Gujarat, who specializes in SQL and business intelligence tools like Power BI. In his role at Wipro, he has delivered actionable insights through comprehensive data analytics and dashboard development. Vikram holds a Bachelor’s degree from Gujarat University and has over eight years of experience in data-driven decision-making.",
+        "location": "ahmedabad",
+        "skills": "SQL, Power BI, Data Analytics",
+        "education": "Gujarat University",
+        "experience": "Senior Software Engineer with 8 years of experience",
+        "companies": "Wipro"
+    },
+    {
+        "text": "Meena Patel is a passionate backend developer interning at armakuni in Bengaluru. She focuses on building scalable web applications using Python and Django, with PostgreSQL as the primary database. Meena earned her Bachelor of Technology from the Indian Institute of Technology Kharagpur, where she honed her skills in full-stack development and database design.",
+        "location": "bengaluru",
+        "skills": "Python, Django, PostgreSQL",
+        "education": "Indian Institute of Technology Kharagpur",
+        "experience": "Intern",
+        "companies": "armakuni"
+    },
+    {
+        "text": "Karan Gupta is a senior software engineer based in Delhi, India, with a strong background in C# and .NET development. At national instruments, he has led the design and implementation of cloud-based solutions on Microsoft Azure, delivering high-availability services for industrial automation. Karan holds a Bachelor’s degree from the Indian Institute of Technology Madras and brings seven years of experience in enterprise software development.",
+        "location": "delhi",
+        "skills": "C#, .NET, Azure",
+        "education": "Indian Institute of Technology Madras",
+        "experience": "Senior Software Engineer with 7 years of experience",
+        "companies": "national instruments"
+    },
+    {
+        "text": "Ananya Bose is a seasoned Java developer with five years of experience, currently employed at techsolve solutions in Bengaluru. She specializes in building enterprise applications using Spring and deploying them on AWS. Ananya earned her Bachelor’s degree from the Indian Institute of Management Ahmedabad and is committed to delivering scalable, secure software solutions.",
+        "location": "bengaluru",
+        "skills": "Java, Spring, AWS",
+        "education": "Indian Institute of Management Ahmedabad",
+        "experience": "5 years of experience",
+        "companies": "techsolve solutions"
+    },
+    {
+        "text": "Rahul Deshmukh is a senior DevOps engineer based in Ahmedabad, India, who excels in Go programming and container orchestration with Kubernetes and Docker. At Infosys, he has automated deployment pipelines and improved system reliability for large-scale services. Rahul holds a Bachelor of Engineering from the University of Mumbai and brings over nine years of experience in cloud infrastructure management.",
+        "location": "ahmedabad",
+        "skills": "Go, Kubernetes, Docker",
+        "education": "University of Mumbai",
+        "experience": "Senior Software Engineer with 9 years of experience",
+        "companies": "Infosys"
+    },
+    {
+        "text": "Nisha Kumar is an analytical intern at national instruments in Bengaluru, focusing on statistical modeling with R and SAS. She assists in designing experiments and interpreting data to support product development. Nisha earned her Bachelor’s degree from the Indian Institute of Science, where she developed a strong foundation in quantitative research methods.",
+        "location": "bengaluru",
+        "skills": "R, SAS, Statistical Analysis",
+        "education": "Indian Institute of Science",
+        "experience": "Intern",
+        "companies": "national instruments"
+    },
+    {
+        "text": "Sameer Patel is a senior software engineer based in Hyderabad, India, with a specialization in Python, Flask, and MongoDB. At armakuni, he has built RESTful APIs and managed NoSQL databases to support real-time analytics. Sameer holds a Bachelor of Technology from Osmania University and brings four years of experience in backend development.",
+        "location": "hyderabad",
+        "skills": "Python, Flask, MongoDB",
+        "education": "Osmania University",
+        "experience": "Senior Software Engineer with 4 years of experience",
+        "companies": "armakuni"
+    },
+    {
+        "text": "Riya Sharma is a full-stack developer with five years of experience, working at techsolve solutions in Bengaluru. She develops dynamic web applications using Vue.js on the front end and Node.js on the back end. Riya earned her Bachelor of Engineering from the Indian Institute of Technology Bombay and is skilled in building responsive, high-performance web solutions.",
+        "location": "bengaluru",
+        "skills": "JavaScript, Vue.js, Node.js",
+        "education": "Indian Institute of Technology Bombay",
+        "experience": "5 years of experience",
+        "companies": "techsolve solutions"
+    },
+    {
+        "text": "Harsh Patel is a senior embedded systems engineer based in Ahmedabad, India, who specializes in C++ and Robot Operating System (ROS). In his role at national instruments, he designs firmware and middleware for industrial robots, ensuring real-time performance and reliability. Harsh holds a Master’s degree from the Indian Institute of Technology Kanpur and has over ten years of experience in robotics development.",
+        "location": "ahmedabad",
+        "skills": "C++, ROS, Embedded Systems",
+        "education": "Indian Institute of Technology Kanpur",
+        "experience": "Senior Software Engineer with 10 years of experience",
+        "companies": "national instruments"
+    },
+    {
+        "text": "Kavita Singh is an analytics intern at Infosys in Bengaluru, where she works with SQL databases and creates interactive dashboards using Power BI and Tableau. She assists in data cleansing and visualization to support business insights. Kavita earned her Bachelor of Technology from the National Institute of Technology Rourkela and is eager to apply data analytics in a corporate environment.",
+        "location": "bengaluru",
+        "skills": "SQL, Power BI, Tableau",
+        "education": "National Institute of Technology Rourkela",
+        "experience": "Intern",
+        "companies": "Infosys"
+    },
+    {
+        "text": "Arjun Kumar is a senior software engineer based in Ahmedabad, India, with expertise in Java, Hibernate, and Oracle databases. At armakuni, he leads the development of enterprise applications that manage large-scale transactions. Arjun holds a Bachelor of Technology from Gujarat University and brings six years of experience in enterprise software development.",
+        "location": "ahmedabad",
+        "skills": "Java, Hibernate, Oracle",
+        "education": "Gujarat University",
+        "experience": "Senior Software Engineer with 6 years of experience",
+        "companies": "armakuni"
+    },
+    {
+        "text": "Sunita Reddy is a machine learning engineer with five years of experience, currently working at national instruments in Bengaluru. She builds deep learning models using TensorFlow and Keras for image recognition tasks and deploys them in production pipelines. Sunita earned her Master’s degree from the Indian Institute of Technology Madras and is passionate about AI-driven innovation.",
+        "location": "bengaluru",
+        "skills": "Python, TensorFlow, Keras",
+        "education": "Indian Institute of Technology Madras",
+        "experience": "5 years of experience",
+        "companies": "national instruments"
+    },
+    {
+        "text": "Amitabh Singh is a senior embedded systems developer based in Chennai, India, who specializes in C, Embedded C, and Real-Time Operating Systems (RTOS). At techsolve solutions, he develops firmware for industrial control devices, ensuring deterministic behavior and high reliability. Amitabh holds a Bachelor of Engineering from Anna University and brings over eight years of experience in embedded development.",
+        "location": "chennai",
+        "skills": "C, Embedded C, RTOS",
+        "education": "Anna University",
+        "experience": "Senior Software Engineer with 8 years of experience",
+        "companies": "techsolve solutions"
+    },
+    {
+        "text": "Shreya Nair is a front-end development intern at armakuni in Bengaluru, focusing on building user interfaces with JavaScript, React, and Redux. She collaborates with senior designers to create responsive and accessible web experiences. Shreya earned her Bachelor of Engineering from the Indian Institute of Technology Kharagpur and is keen to advance her front-end development skills.",
+        "location": "bengaluru",
+        "skills": "JavaScript, React, Redux",
+        "education": "Indian Institute of Technology Kharagpur",
+        "experience": "Intern",
+        "companies": "armakuni"
+    },
+    {
+        "text": "Rahul Kumar is a senior data engineer based in Ahmedabad, India, who specializes in SQL and Azure Data Factory for building data pipelines into Azure Data Lake. At national instruments, he has designed scalable data ingestion workflows that support real-time analytics. Rahul holds a Bachelor of Technology from Gujarat University and brings nine years of experience in data engineering.",
+        "location": "ahmedabad",
+        "skills": "SQL, Azure Data Factory, Data Lake",
+        "education": "Gujarat University",
+        "experience": "Senior Software Engineer with 9 years of experience",
+        "companies": "national instruments"
+    },
+    {
+        "text": "Kavita Gupta is a backend engineer with five years of experience, currently employed at techsolve solutions in Bengaluru. She designs and implements microservices using Java and Spring Boot, ensuring high availability and scalability. Kavita earned her Bachelor’s degree from the Indian Institute of Technology Bombay and is dedicated to building resilient distributed systems.",
+        "location": "bengaluru",
+        "skills": "Java, Spring Boot, Microservices",
+        "education": "Indian Institute of Technology Bombay",
+        "experience": "5 years of experience",
+        "companies": "techsolve solutions"
+    },
+    {
+        "text": "Rohan Patel is a data science intern at Infosys in Pune, India, where he works with Python and Pandas to clean and analyze datasets. He creates visualizations to communicate insights and supports predictive modeling projects. Rohan earned his Bachelor of Science from Pune University and is eager to grow his data analytics expertise.",
+        "location": "pune",
+        "skills": "Python, Pandas, Data Visualization",
+        "education": "Pune University",
+        "experience": "Intern",
+        "companies": "Infosys"
+    },
+    {
+        "text": "Anjali Sharma is a senior full-stack developer based in Bengaluru, India, with seven years of experience in JavaScript, Angular, and Node.js. At armakuni, she leads the development of enterprise web applications, focusing on performance and maintainability. Anjali holds a Bachelor of Technology from the Indian Institute of Technology Kanpur and is passionate about delivering high-quality software.",
+        "location": "bengaluru",
+        "skills": "JavaScript, Angular, Node.js",
+        "education": "Indian Institute of Technology Kanpur",
+        "experience": "Senior Software Engineer with 7 years of experience",
+        "companies": "armakuni"
+    },
+    {
+        "text": "Pranav Reddy is a senior robotics engineer based in Ahmedabad, India, who specializes in C++ and OpenCV for computer vision applications. In his role at national instruments, he designs algorithms that enable robots to navigate complex environments. Pranav earned his Master’s degree from the Indian Institute of Technology Bombay and brings ten years of experience in robotics research.",
+        "location": "ahmedabad",
+        "skills": "C++, OpenCV, Robotics",
+        "education": "Indian Institute of Technology Bombay",
+        "experience": "Senior Software Engineer with 10 years of experience",
+        "companies": "national instruments"
+    },
+    {
+        "text": "Meera Patel is a data engineer with five years of experience, currently working at techsolve solutions in Bengaluru. She develops data pipelines using SQL and Python, and applies data mining techniques to uncover hidden patterns in large datasets. Meera holds a Bachelor of Technology from the Indian Institute of Technology Delhi and is dedicated to extracting value from data.",
+        "location": "bengaluru",
+        "skills": "SQL, Python, Data Mining",
+        "education": "Indian Institute of Technology Delhi",
+        "experience": "5 years of experience",
+        "companies": "techsolve solutions"
+    },
+    {
+        "text": "Vikas Singh is a software development intern at Infosys in Ahmedabad, where he works on building microservices with Java and Spring, and containerizes them using Docker. He collaborates with senior developers to learn best practices in cloud-native application development. Vikas earned his Bachelor’s degree from Gujarat University and is eager to grow his backend skills.",
+        "location": "ahmedabad",
+        "skills": "Java, Spring, Docker",
+        "education": "Gujarat University",
+        "experience": "Intern",
+        "companies": "Infosys"
+    },
+    {
+        "text": "Shalini Gupta is a senior machine learning engineer based in Bengaluru, India, who focuses on building predictive models using Python and Scikit-learn. At armakuni, she leads a team that develops AI solutions for manufacturing optimization. Shalini holds a Master’s degree from the Indian Institute of Technology Madras and brings eight years of experience in applied machine learning.",
+        "location": "bengaluru",
+        "skills": "Python, Machine Learning, Scikit-learn",
+        "education": "Indian Institute of Technology Madras",
+        "experience": "Senior Software Engineer with 8 years of experience",
+        "companies": "armakuni"
+    },
+    {
+        "text": "Aravind Rao is a senior software engineer based in Kolkata, India, with a strong background in Java, Hibernate, and Oracle database technologies. At national instruments, he has led the development of high-throughput transaction processing systems. Aravind holds a Bachelor of Engineering from Jadavpur University and brings six years of experience in enterprise software development.",
+        "location": "kolkata",
+        "skills": "Java, Hibernate, Oracle",
+        "education": "Jadavpur University",
+        "experience": "Senior Software Engineer with 6 years of experience",
+        "companies": "national instruments"
+    },
+    {
+        "text": "Deepika Menon is an analytics intern at techsolve solutions in Bengaluru, where she develops interactive dashboards using R and Shiny. She assists in data wrangling and statistical analysis to support product decisions. Deepika earned her Bachelor of Technology from the Indian Institute of Technology Kharagpur and is enthusiastic about data-driven storytelling.",
+        "location": "bengaluru",
+        "skills": "R, Shiny, Data Visualization",
+        "education": "Indian Institute of Technology Kharagpur",
+        "experience": "Intern",
+        "companies": "techsolve solutions"
+    },
+    {
+        "text": "Suresh Kumar is a senior cloud developer based in Ahmedabad, India, who specializes in C#, .NET, and Azure Functions. At armakuni, he builds serverless solutions that scale automatically to handle variable workloads. Suresh holds a Bachelor of Engineering from Gujarat University and brings nine years of experience in cloud application development.",
+        "location": "ahmedabad",
+        "skills": "C#, .NET, Azure Functions",
+        "education": "Gujarat University",
+        "experience": "Senior Software Engineer with 9 years of experience",
+        "companies": "armakuni"
+    },
+    {
+        "text": "Pooja Sharma is a front-end developer with five years of experience, currently employed at national instruments in Bengaluru. She creates interactive user interfaces using JavaScript, React, and TypeScript, and ensures cross-browser compatibility and performance. Pooja earned her Bachelor of Engineering from the Indian Institute of Technology Bombay and is passionate about delivering engaging web experiences.",
+        "location": "bengaluru",
+        "skills": "JavaScript, React, TypeScript",
+        "education": "Indian Institute of Technology Bombay",
+        "experience": "5 years of experience",
+        "companies": "national instruments"
+    }
+]

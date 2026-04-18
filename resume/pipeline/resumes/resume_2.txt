@@ -1,0 +1,58 @@
+Rahul Kumar
+Full Stack Developer | Integrated Dual Degree (Btech+Mtech) | CSE IIT Kharagpur
+
+[rahulkumar2207@gmail.com](mailto:rahulkumar2207@gmail.com) | +918117244114 | India | rahul-kumar
+
+---
+
+WORK EXPERIENCE
+
+TechSolve Solutions
+Software Development Intern | July 2024 – Dec 2024
+
+* Developed a responsive web application using React.js and TailwindCSS, improving user engagement by 15%.
+* Collaborated with a team of 4 to implement a RESTful API using Node.js and Express, ensuring seamless data flow between the frontend and backend.
+* Optimized database queries in MongoDB, reducing query response time by 20%.
+* Integrated JWT-based authentication, securing user access for 500+ accounts.
+* Participated in code reviews and followed Agile methodologies, improving code quality and development efficiency.
+* Deployed the application on AWS S3 and EC2, ensuring scalability and 99.9% uptime.
+
+---
+
+EDUCATION
+
+IIT Kharagpur
+Integrated Dual Degree (Btech+Mtech) - 9.2/10 | 2019 – 2024
+
+---
+
+PROJECT
+
+TaskManager Pro | 2019 – 2020
+
+* Developed TaskManager Pro, a task management web application to streamline daily task organization and team collaboration.
+* Implemented user authentication (signup, login, and password recovery) with secure JWT-based access, ensuring data protection for 1,000+ users.
+* Designed an intuitive task management system with CRUD operations, improving task completion efficiency by 25%.
+* Enabled team collaboration by allowing task sharing and assignments, boosting team productivity by 30%.
+* Integrated email notifications for task updates and deadlines, reducing missed deadlines by 20%.
+* Built using React.js, Node.js (Express), MongoDB, AWS S3/EC2, and JWT authentication, ensuring scalability and performance.
+
+Portfolio Builder | 2020 – 2021
+
+* Developed a dynamic web application enabling users to create and customize professional portfolios with real-time previews.
+* Integrated drag-and-drop features using React.js, enhancing user experience and reducing portfolio creation time by 40%.
+* Built with React.js, Node.js, and MongoDB, and deployed on AWS S3/EC2, ensuring fast load times and scalability.
+
+---
+
+SKILLS
+
+Languages: C/C++, Python, Javascript, Java, Scala
+Frameworks: React.js, Django, Vue.js, Springboot, Flink, Spark
+Cloud/Database/Tech-Stack: Postgres, MS-SQL, Mysql, AWS Services, Azure Services, ELK Stack, Prometheus, Kubernetes, Docker, Aerospike, Airflow, Helm
+
+---
+
+Achievement
+
+* AIR 756 in JEE Advance 2019

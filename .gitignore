@@ -1,0 +1,178 @@
+#  Python cache
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+
+#  Virtual environments
+
+venv/
+.env/
+env/
+ENV/
+
+#  Jupyter notebooks
+
+.ipynb_checkpoints/
+
+#  Logs
+
+*.log
+
+#  OS files
+
+.DS_Store
+Thumbs.db
+
+#  IDE files
+
+.vscode/
+.idea/
+
+#  Model files (IMPORTANT)
+
+*.pt
+*.pth
+*.bin
+*.h5
+*.ckpt
+*.safetensors
+
+#  Hugging Face cache
+
+.cache/
+huggingface/
+hf_cache/
+transformers_cache/
+
+#  Dataset files
+
+data/
+datasets/
+*.csv
+*.jsonl
+
+#  Training outputs
+
+outputs/
+runs/
+checkpoints/
+logs/
+
+#  Tokenizers / vocab
+
+tokenizer.json
+vocab.json
+merges.txt
+
+#  Environment variables
+
+.env
+
+#  Temporary files
+
+*.tmp
+*.temp
+
+#  Build files
+
+dist/
+build/
+*.egg-info/
+
+# CUDA / compiled
+
+*.so
+*.dll
+*.dylib
+
+
+# 🔥 Python cache
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+
+# 🔥 Virtual environments
+
+venv/
+.env/
+env/
+ENV/
+
+# 🔥 Jupyter notebooks
+
+.ipynb_checkpoints/
+
+# 🔥 Logs
+
+*.log
+
+# 🔥 OS files
+
+.DS_Store
+Thumbs.db
+
+# 🔥 IDE files
+
+.vscode/
+.idea/
+
+# 🔥 Model files (IMPORTANT)
+
+*.pt
+*.pth
+*.bin
+*.h5
+*.ckpt
+*.safetensors
+
+# 🔥 Hugging Face cache
+
+.cache/
+huggingface/
+hf_cache/
+transformers_cache/
+
+# 🔥 Dataset files
+
+data/
+datasets/
+*.csv
+*.jsonl
+
+# 🔥 Training outputs
+
+outputs/
+runs/
+checkpoints/
+logs/
+
+# 🔥 Tokenizers / vocab
+
+tokenizer.json
+vocab.json
+merges.txt
+
+# 🔥 Environment variables
+
+.env
+
+# 🔥 Temporary files
+
+*.tmp
+*.temp
+
+# 🔥 Build files
+
+dist/
+build/
+*.egg-info/
+
+# 🔥 CUDA / compiled
+
+*.so
+*.dll
+*.dylib

@@ -1,0 +1,108 @@
+## **ARJUN MEHTA**
+
+📞 +91 96XXXXXXX | ✉️ [arjun.mehta@email.com](mailto:arjun.mehta@email.com) | 🔗 linkedin.com/in/arjunmehta
+
+---
+
+## **PROFILE**
+
+Strategic IT Project Manager with 7 years of experience in delivering data-driven and AI-powered applications. Expertise in Python-based backend systems, AWS cloud solutions, and integrating Large Language Models (LLMs) into business workflows.
+
+Experienced in handling full project lifecycle from requirement gathering to deployment and post-production support, with a strong focus on performance, scalability, and user experience.
+
+---
+
+## **CORE COMPETENCIES**
+
+* End-to-End Project Delivery
+* Cloud Architecture (AWS)
+* AI/LLM Product Development
+* Team Leadership & Mentoring
+* DevOps & CI/CD Coordination
+* Risk Analysis & Mitigation
+* Client Engagement
+
+---
+
+## **TECHNICAL SKILLS**
+
+* **Languages:** Python, Bash
+* **Cloud:** AWS (EC2, S3, ECS, Lambda, CloudWatch)
+* **AI/ML:** LLM Integration, Embeddings, Vector Databases (Pinecone)
+* **Frameworks:** Flask, FastAPI
+* **Databases:** MySQL, Redis
+* **Tools:** Jira, Slack, Docker, Kubernetes
+
+---
+
+## **PROFESSIONAL EXPERIENCE**
+
+### **Senior Project Manager – AI & Cloud**
+
+**DataMind Solutions | Bangalore, India**
+📅 Apr 2022 – Present
+
+* Led AI initiatives integrating LLMs into enterprise workflows
+* Designed scalable backend systems using Python microservices
+* Managed AWS-based deployments and monitoring
+
+**Achievements**
+
+* Built internal AI assistant improving team productivity by 50%
+* Reduced cloud costs by optimizing AWS resource usage
+
+---
+
+### **Project Manager**
+
+**TechWave Pvt Ltd | Hyderabad, India**
+📅 Feb 2020 – Mar 2022
+
+* Managed multiple SaaS applications hosted on AWS
+* Led DevOps initiatives including CI/CD pipeline setup
+* Coordinated cross-functional teams
+
+---
+
+### **Software Engineer**
+
+**CodeCraft Technologies | Pune, India**
+📅 Jul 2017 – Jan 2020
+
+* Developed backend APIs and services in Python
+* Supported system design and testing activities
+
+---
+
+## **PROJECTS**
+
+* AI Resume Matching Engine using embeddings + vector DB
+* LLM-powered customer analytics dashboard
+* Cloud-native SaaS application on AWS
+
+---
+
+## **EDUCATION**
+
+* B.Tech – Computer Engineering, VIT Vellore | 2017
+
+---
+
+## **CERTIFICATIONS**
+
+* AWS Certified Solutions Architect
+* PMP (Project Management Professional)
+* Deep Learning Specialization
+
+---
+
+## **SOFT SKILLS**
+
+Leadership | Strategic Thinking | Problem Solving | Collaboration
+
+---
+
+## **PERSONAL DETAILS**
+
+Languages: English, Hindi
+Location: Bangalore, India

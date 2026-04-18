@@ -1,0 +1,109 @@
+## **PRIYA DESAI**
+
+📞 +91 97XXXXXXX | ✉️ [priya.desai@email.com](mailto:priya.desai@email.com) | 🔗 linkedin.com/in/priyadesai
+
+---
+
+## **PROFILE**
+
+Dynamic IT Project Manager with 7 years of experience delivering AI-driven and cloud-native applications. Specialized in Python development, AWS infrastructure, and Large Language Model (LLM) integrations for enterprise use cases such as automation, recommendation systems, and intelligent assistants.
+
+Strong track record of managing distributed teams, handling multiple stakeholders, and delivering scalable solutions in Agile environments.
+
+---
+
+## **CORE COMPETENCIES**
+
+* Agile Project Management (Scrum, Kanban)
+* AI/ML & LLM Product Delivery
+* AWS Cloud Deployment & Optimization
+* Python Application Development
+* Stakeholder & Client Management
+* Risk Mitigation & Quality Assurance
+* Sprint Planning & Execution
+
+---
+
+## **TECHNICAL SKILLS**
+
+* **Languages:** Python, SQL
+* **Cloud:** AWS (Lambda, EC2, S3, DynamoDB, SageMaker)
+* **AI/ML:** LLM APIs, Prompt Engineering, RAG Pipelines
+* **Frameworks:** FastAPI, Django
+* **Tools:** Jira, Notion, GitHub, Docker
+* **Databases:** PostgreSQL, MongoDB
+
+---
+
+## **PROFESSIONAL EXPERIENCE**
+
+### **IT Project Manager – AI Solutions**
+
+**InnovateAI Labs | Mumbai, India**
+📅 Aug 2022 – Present
+
+* Led development of LLM-powered knowledge assistants for enterprise clients
+* Designed RAG pipelines for document retrieval and semantic search
+* Managed AWS infrastructure ensuring scalability and cost efficiency
+* Collaborated with data science teams for model integration and evaluation
+
+**Achievements**
+
+* Improved document retrieval accuracy by 35% using optimized embeddings
+* Reduced deployment time by 40% using CI/CD automation
+
+---
+
+### **Project Manager**
+
+**CloudBridge Technologies | Pune, India**
+📅 Jan 2020 – Jul 2022
+
+* Delivered multiple cloud-native applications using AWS services
+* Managed backend development teams working on Python APIs
+* Ensured sprint delivery and maintained product roadmap
+
+---
+
+### **Software Developer**
+
+**NextGen Systems | Ahmedabad, India**
+📅 Jul 2017 – Dec 2019
+
+* Developed REST APIs and backend services using Python
+* Assisted in migrating legacy systems to cloud
+
+---
+
+## **PROJECTS**
+
+* AI Legal Document Analyzer (LLM-based summarization tool)
+* Smart FAQ Chatbot using RAG architecture
+* AWS-based scalable microservices platform
+
+---
+
+## **EDUCATION**
+
+* B.Tech – Information Technology, DAIICT Gandhinagar | 2017
+
+---
+
+## **CERTIFICATIONS**
+
+* AWS Certified Developer – Associate
+* Scrum Master Certification
+* NLP Specialization
+
+---
+
+## **SOFT SKILLS**
+
+Leadership | Communication | Analytical Thinking | Decision Making
+
+---
+
+## **PERSONAL DETAILS**
+
+Languages: English, Hindi, Gujarati
+Location: Mumbai, India
